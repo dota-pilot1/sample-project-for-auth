@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+twilio-callcenter-server/.gradle/
+twilio-callcenter-server/build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Node
+twilio-callcenter-front/node_modules/
+twilio-callcenter-front/.next/
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
